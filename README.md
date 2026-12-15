@@ -2,30 +2,32 @@
 
 ### <img src="https://flagcdn.com/w40/br.png" width="28" alt="Brasil"> Português
 
-**Desenvolvedor Trainee** e estudante de **Sistemas para Internet** (6º e último semestre) na **Fatec São Roque** (2024–2026).
+**Desenvolvedor Trainee** e **Tecnólogo em Sistemas para Internet**, formado pela **Fatec São Roque** (2024–2026).
 
-Em 2026 eu me formarei como Tecnólogo em Sistemas para Internet na Fatec São Roque. Possuo inglês avançado e em breve irei buscar aprender novos idiomas, tais como francês, japonês, chinês, italiano e, quem sabe, espanhol.
+Concluí minha graduação em 2026 e sigo evoluindo na carreira de desenvolvimento, com foco em back-end e arquitetura de software. Tenho inglês avançado e pretendo aprender novos idiomas, como francês, japonês, chinês, italiano e, quem sabe, espanhol.
 
-Em relação às minhas relações interpessoais, acredito que me dou muito bem com todo mundo, dentro e fora do ambiente de trabalho. Gosto de trabalhar em equipe, ajudando uns aos outros.
+Me dou bem com todo mundo, dentro e fora do ambiente de trabalho. Gosto de trabalhar em equipe e de ajudar quem está ao meu lado.
 
-Na área de TI, sei fazer manutenção de hardware, utilizar bem o pacote Office e usar o Figma para prototipagem. Também sei fazer edição de vídeo (Premiere/Vegas) e gosto de dizer que sei utilizar até que bem o Photoshop.
+Na área de TI, sei fazer manutenção de hardware, domino o pacote Office e uso o Figma para prototipagem. Também edito vídeos (Premiere/Vegas) e me viro bem no Photoshop.
 
 📍 São Roque – SP, Brasil
 💼 Atuando na **Prezensa**
+🎓 Formado em Sistemas para Internet – Fatec São Roque
 🔗 [LinkedIn](https://www.linkedin.com/in/amauri-carlos/)
 
 ### <img src="https://flagcdn.com/w40/us.png" width="28" alt="USA"> English
 
-**Trainee Developer** and **Internet Systems** student (6th and final semester) at **Fatec São Roque** (2024–2026).
+**Trainee Developer** and **Associate Degree graduate in Internet Systems** from **Fatec São Roque** (2024–2026).
 
-In 2026, I will graduate with an Associate Degree in Internet Systems from Fatec São Roque. I have advanced English and plan to learn new languages soon, such as French, Japanese, Chinese, Italian, and maybe Spanish.
+I completed my degree in 2026 and I'm continuing to grow as a developer, focusing on back-end and software architecture. I have advanced English and plan to learn new languages, such as French, Japanese, Chinese, Italian, and maybe Spanish.
 
-As for interpersonal skills, I believe I get along well with everyone, both inside and outside the workplace. I enjoy teamwork and helping one another.
+I get along well with everyone, both inside and outside the workplace. I enjoy teamwork and helping the people around me.
 
-In IT, I can perform hardware maintenance, I'm proficient with the Microsoft Office suite, and I use Figma for prototyping. I can also edit videos (Premiere/Vegas), and I like to say I'm pretty good with Photoshop.
+In IT, I can perform hardware maintenance, I'm proficient with the Microsoft Office suite, and I use Figma for prototyping. I also edit videos (Premiere/Vegas) and I'm pretty good with Photoshop.
 
 📍 São Roque – SP, Brazil
 💼 Working at **Prezensa**
+🎓 Graduated in Internet Systems – Fatec São Roque
 🔗 [LinkedIn](https://www.linkedin.com/in/amauri-carlos/)
 
 ---
@@ -57,14 +59,14 @@ In IT, I can perform hardware maintenance, I'm proficient with the Microsoft Off
 
 <img src="https://flagcdn.com/w40/br.png" width="20" alt="Brasil">
 
-- Concluir o TCC (GDA) e a graduação na Fatec São Roque
 - Evoluir como desenvolvedor trainee, com foco em back-end e arquitetura de software
-
+- Aprender novos idiomas (francês, japonês, chinês, italiano e etc.)
+- Buscar especializações e um mestrado
 <img src="https://flagcdn.com/w40/us.png" width="20" alt="USA">
 
-- Finish my capstone project (GDA) and my degree at Fatec São Roque
 - Grow as a trainee developer, focusing on back-end and software architecture
-
+- Learn new languages (French, Japanese, Chinese, Italian, and etc.)
+- Pursue specializations and a master's degree
 ---
 
 ## 📫 Contato | Contact
